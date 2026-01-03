@@ -3,492 +3,251 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="A 3DVR Builder helping businesses with technology, automation, and modern tools." />
-  <title>3DVR Builder • Helping Businesses with Technology</title>
+  <meta name="description" content="Personal technology builder page for helping businesses with modern tools." />
+  <title>Helping Businesses with Technology</title>
 
   <style>
     :root{
       --bg:#0b0f14;
       --panel:#0f1722;
-      --panel2:#0b1220;
       --text:#e9eef6;
       --muted:#aab6c7;
       --line:rgba(255,255,255,.10);
       --accent:#00ffc8;
       --accent2:#7c5cff;
-      --shadow: 0 18px 60px rgba(0,0,0,.45);
-      --radius: 18px;
-      --radius2: 26px;
-      --max: 1040px;
+      --radius:18px;
+      --radius2:26px;
+      --max:980px;
+      --shadow:0 18px 60px rgba(0,0,0,.45);
     }
 
     *{box-sizing:border-box}
-    html,body{height:100%}
     body{
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
       background:
-        radial-gradient(1200px 700px at 20% 10%, rgba(0,255,200,.12), transparent 60%),
-        radial-gradient(900px 600px at 80% 20%, rgba(124,92,255,.14), transparent 55%),
-        radial-gradient(900px 600px at 60% 90%, rgba(0,255,200,.08), transparent 55%),
+        radial-gradient(900px 600px at 20% 10%, rgba(0,255,200,.12), transparent 60%),
+        radial-gradient(700px 500px at 80% 20%, rgba(124,92,255,.14), transparent 55%),
         var(--bg);
       color:var(--text);
-      line-height:1.5;
+      line-height:1.55;
     }
 
+    .wrap{max-width:var(--max); margin:auto; padding:20px}
     a{color:inherit}
-    .wrap{max-width:var(--max); margin:0 auto; padding:20px;}
-    .topbar{
-      display:flex; align-items:center; justify-content:space-between;
-      gap:14px; padding:10px 2px; margin-bottom:14px;
-    }
-    .brand{
-      display:flex; align-items:center; gap:10px; text-decoration:none;
-      opacity:.96;
-    }
-    .logo{
-      width:40px;height:40px;border-radius:14px;
-      background:
-        radial-gradient(14px 14px at 30% 30%, rgba(255,255,255,.7), rgba(255,255,255,0) 60%),
-        conic-gradient(from 210deg, var(--accent), var(--accent2), var(--accent));
-      box-shadow: 0 10px 30px rgba(0,0,0,.35);
-      border: 1px solid rgba(255,255,255,.18);
-    }
-    .brand .t1{font-weight:800; letter-spacing:.2px}
-    .brand .t2{font-size:12px; color:var(--muted); margin-top:-2px}
 
-    .nav{
-      display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+    header{
+      display:flex; justify-content:space-between; align-items:center;
+      margin-bottom:18px;
     }
-    .chip{
-      display:inline-flex; align-items:center; gap:8px;
-      padding:10px 12px;
-      border-radius:999px;
-      border:1px solid var(--line);
-      background: rgba(255,255,255,.04);
-      text-decoration:none;
-      font-weight:650;
-      font-size:13px;
-      transition: transform .15s ease, background .15s ease, border-color .15s ease;
-    }
-    .chip:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18)}
-    .chip.primary{
-      border-color: rgba(0,255,200,.35);
-      background: linear-gradient(135deg, rgba(0,255,200,.14), rgba(124,92,255,.12));
+
+    .subtle{
+      font-size:13px; color:var(--muted)
     }
 
     .hero{
       border:1px solid var(--line);
-      border-radius: var(--radius2);
-      background:
-        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
-      box-shadow: var(--shadow);
+      border-radius:var(--radius2);
+      background:rgba(255,255,255,.04);
+      box-shadow:var(--shadow);
       padding:26px;
-      overflow:hidden;
-      position:relative;
-    }
-
-    .hero::before{
-      content:"";
-      position:absolute; inset:-2px;
-      background:
-        radial-gradient(500px 200px at 20% 0%, rgba(0,255,200,.22), transparent 60%),
-        radial-gradient(420px 220px at 80% 20%, rgba(124,92,255,.20), transparent 60%);
-      opacity:.55;
-      pointer-events:none;
-      filter: blur(0.2px);
-    }
-
-    .hero-grid{
-      position:relative;
-      display:grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap:18px;
-      align-items:stretch;
-    }
-
-    @media (max-width: 900px){
-      .hero-grid{grid-template-columns:1fr}
     }
 
     .kicker{
-      display:inline-flex; align-items:center; gap:10px;
-      font-weight:750; font-size:13px; color:var(--muted);
-      letter-spacing:.25px;
+      display:inline-block;
+      padding:8px 12px;
+      border-radius:999px;
       border:1px solid var(--line);
-      padding:8px 12px; border-radius:999px;
-      background: rgba(0,0,0,.18);
-      width: fit-content;
+      font-size:13px;
+      color:var(--muted);
+      margin-bottom:12px;
     }
 
-    .dot{
-      width:10px;height:10px;border-radius:999px;
-      background: var(--accent);
-      box-shadow: 0 0 0 4px rgba(0,255,200,.12);
+    h1{
+      margin:0 0 10px;
+      font-size:38px;
+      line-height:1.1;
+      letter-spacing:-.5px;
     }
 
-    h1{margin:12px 0 10px; font-size:40px; line-height:1.08; letter-spacing:-.7px}
-    @media (max-width: 520px){ h1{font-size:34px} }
-    .sub{color:var(--muted); font-size:16px; max-width:62ch}
-    .cta-row{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px}
+    @media(max-width:520px){
+      h1{font-size:32px}
+    }
+
+    .lead{
+      color:var(--muted);
+      max-width:60ch;
+    }
+
+    .cta{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin-top:18px;
+    }
+
     .btn{
-      display:inline-flex; align-items:center; justify-content:center; gap:10px;
       padding:12px 14px;
-      border-radius: 14px;
+      border-radius:14px;
       border:1px solid var(--line);
-      background: rgba(255,255,255,.05);
+      background:rgba(255,255,255,.05);
       text-decoration:none;
-      font-weight:800;
-      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      font-weight:700;
+      transition:.15s;
     }
-    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18)}
+
+    .btn:hover{
+      background:rgba(255,255,255,.08);
+      transform:translateY(-1px);
+    }
+
     .btn.primary{
-      border-color: rgba(0,255,200,.42);
-      background: linear-gradient(135deg, rgba(0,255,200,.18), rgba(124,92,255,.14));
+      border-color:rgba(0,255,200,.4);
+      background:linear-gradient(135deg, rgba(0,255,200,.18), rgba(124,92,255,.14));
     }
-    .btn small{font-weight:750; color:var(--muted)}
+
+    section{margin-top:20px}
 
     .card{
       border:1px solid var(--line);
-      border-radius: var(--radius);
-      background: rgba(0,0,0,.16);
+      border-radius:var(--radius);
+      background:rgba(0,0,0,.16);
       padding:18px;
     }
 
-    .profile{
-      display:flex; gap:14px; align-items:center;
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
     }
-    .avatar{
-      width:52px;height:52px;border-radius:18px;
-      border:1px solid rgba(255,255,255,.18);
-      background:
-        radial-gradient(18px 18px at 35% 35%, rgba(255,255,255,.55), rgba(255,255,255,0) 60%),
-        linear-gradient(135deg, rgba(0,255,200,.26), rgba(124,92,255,.22));
-      box-shadow: 0 12px 40px rgba(0,0,0,.35);
-      display:flex; align-items:center; justify-content:center;
-      font-weight:900;
-    }
-    .profile h2{margin:0; font-size:18px}
-    .profile p{margin:4px 0 0; color:var(--muted); font-size:13px}
 
-    .mini{
-      margin-top:14px;
-      display:grid; grid-template-columns:1fr; gap:10px;
+    @media(max-width:900px){
+      .grid{grid-template-columns:1fr}
     }
-    .mini .row{
-      display:flex; align-items:flex-start; gap:10px;
-      color:var(--muted); font-size:13px;
-      border-top:1px solid rgba(255,255,255,.06);
-      padding-top:10px;
+
+    .feature h3{
+      margin:0 0 6px;
+      font-size:16px;
     }
-    .mini .row:first-child{border-top:0; padding-top:0}
-    .ico{width:18px; height:18px; opacity:.9; flex:0 0 auto}
-    .tag{
-      display:inline-flex; align-items:center; gap:8px;
-      padding:8px 10px;
-      border-radius:999px;
-      border:1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.04);
+
+    .feature p{
+      margin:0;
+      font-size:14px;
       color:var(--muted);
-      font-size:12px;
-      font-weight:700;
-      margin-right:8px;
-      margin-top:8px;
-    }
-
-    .section{margin-top:18px}
-    .section h3{margin:0 0 10px; font-size:16px; letter-spacing:.2px}
-    .grid3{
-      display:grid; grid-template-columns:repeat(3, 1fr); gap:12px;
-    }
-    @media (max-width: 900px){ .grid3{grid-template-columns:1fr} }
-    .feature{
-      border:1px solid rgba(255,255,255,.10);
-      border-radius: var(--radius);
-      background: rgba(255,255,255,.03);
-      padding:16px;
-    }
-    .feature h4{margin:10px 0 6px; font-size:15px}
-    .feature p{margin:0; color:var(--muted); font-size:13px}
-    .badge{
-      display:inline-flex; align-items:center; gap:8px;
-      padding:8px 10px;
-      border-radius:999px;
-      border:1px solid rgba(0,255,200,.22);
-      background: rgba(0,255,200,.06);
-      font-weight:800;
-      font-size:12px;
-      width: fit-content;
-    }
-
-    .pillbox{
-      display:flex; flex-wrap:wrap; gap:10px;
-      margin-top:10px;
-    }
-
-    details{
-      border:1px solid rgba(255,255,255,.10);
-      border-radius: var(--radius);
-      background: rgba(255,255,255,.03);
-      padding:12px 14px;
-    }
-    summary{
-      cursor:pointer;
-      font-weight:850;
-      letter-spacing:.2px;
-      list-style:none;
-    }
-    summary::-webkit-details-marker{display:none}
-    .muted{color:var(--muted)}
-    .note{
-      margin-top:10px;
-      padding:12px 12px;
-      border-radius: var(--radius);
-      border: 1px dashed rgba(255,255,255,.18);
-      background: rgba(0,0,0,.14);
-      color: var(--muted);
-      font-size: 13px;
     }
 
     footer{
-      margin-top:18px;
-      border:1px solid rgba(255,255,255,.10);
-      border-radius: var(--radius2);
-      background: rgba(0,0,0,.14);
-      padding:16px;
-      color: var(--muted);
-      font-size: 13px;
-      display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+      margin-top:22px;
+      font-size:13px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:10px;
     }
-    .smalllinks{display:flex; gap:10px; flex-wrap:wrap}
-    .smalllinks a{opacity:.9}
-    .smalllinks a:hover{opacity:1}
 
-    /* Tiny utility */
-    .sr{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .note{
+      border:1px dashed rgba(255,255,255,.2);
+      border-radius:14px;
+      padding:12px;
+      font-size:13px;
+      color:var(--muted);
+      background:rgba(0,0,0,.14);
+    }
   </style>
 </head>
 
 <body>
   <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="https://3dvr.tech" target="_blank" rel="noopener">
-        <div class="logo" aria-hidden="true"></div>
-        <div>
-          <div class="t1">3DVR.tech</div>
-          <div class="t2">Builder Profile • Starter Site</div>
-        </div>
-      </a>
-
-      <nav class="nav" aria-label="Site navigation">
-        <a class="chip" href="#help">What I help with</a>
-        <a class="chip" href="#community">3DVR community</a>
-        <a class="chip" href="#contact">Contact</a>
-        <a class="chip primary" href="#customize">Customize</a>
-      </nav>
+    <header>
+      <div>
+        <strong>Personal Builder Page</strong><br>
+        <span class="subtle">Early draft • easy to customize</span>
+      </div>
+      <div class="subtle">
+        Powered by 3DVR.tech
+      </div>
     </header>
 
     <main>
-      <section class="hero" aria-label="Hero">
-        <div class="hero-grid">
-          <div>
-            <div class="kicker"><span class="dot" aria-hidden="true"></span> 3DVR Builder • helping businesses with technology</div>
-            <h1>Modern tech help for real-world businesses.</h1>
-            <p class="sub">
-              This is a starter Builder page for a new 3DVR community member.
-              It’s designed to be easy to edit: a simple place to explain what you do, what you’re learning, and who you want to help.
-            </p>
+      <section class="hero">
+        <span class="kicker">Helping businesses with technology</span>
 
-            <div class="cta-row">
-              <a class="btn primary" href="#customize" aria-label="Customize this page">Customize this page</a>
-              <a class="btn" href="#contact">Request help <small>(quick chat)</small></a>
-              <a class="btn" href="https://3dvr.tech" target="_blank" rel="noopener">Explore 3DVR</a>
-            </div>
+        <h1>ttvreskgo@gmail.com</h1>
 
-            <div class="pillbox" aria-label="Quick tags">
-              <span class="tag">Small business support</span>
-              <span class="tag">Web & tools</span>
-              <span class="tag">Automation</span>
-              <span class="tag">Systems thinking</span>
-            </div>
-          </div>
+        <p class="lead">
+          This is a personal starter page for someone interested in helping
+          businesses use technology more effectively — websites, tools,
+          automation, and practical problem-solving.
+        </p>
 
-          <aside class="card" aria-label="Builder profile card">
-            <div class="profile">
-              <div class="avatar" title="Builder initials">TB</div>
-              <div>
-                <h2>Builder Name (editable)</h2>
-                <p>Warm intro via a 3DVR member • Early-stage builder</p>
-              </div>
-            </div>
+        <div class="cta">
+          <a
+            class="btn primary"
+            href="mailto:ttvreskgo@gmail.com
+              ?subject=Quick%20question%20about%20your%20tech%20help
+              &body=Hey%20—%20I%20saw%20your%20page%20and%20wanted%20to%20reach%20out.%0A%0AWhat%20kind%20of%20tech%20do%20you%20most%20enjoy%20helping%20businesses%20with%3F"
+          >
+            Contact me
+          </a>
 
-            <div class="mini">
-              <div class="row">
-                <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2" opacity=".9"/>
-                  <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2"/>
-                </svg>
-                <div>
-                  <div><strong>Email</strong></div>
-                  <div><a href="mailto:ttvreskgo@gmail.com">ttvreskgo@gmail.com</a></div>
-                </div>
-              </div>
-
-              <div class="row">
-                <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z" stroke="currentColor" stroke-width="2"/>
-                  <path d="M12 12a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"/>
-                </svg>
-                <div>
-                  <div><strong>Region</strong></div>
-                  <div class="muted">Add a city or “remote”</div>
-                </div>
-              </div>
-
-              <div class="row">
-                <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2"/>
-                  <path d="M7 17h10a4 4 0 002-7.5A6 6 0 004 11a5 5 0 003 6z" stroke="currentColor" stroke-width="2" opacity=".95"/>
-                </svg>
-                <div>
-                  <div><strong>Focus</strong></div>
-                  <div class="muted">Helping businesses with technology</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="note">
-              <strong>Quick edit:</strong> replace “Builder Name” + add 1 sentence about who you help.
-              That’s enough to make this page feel real.
-            </div>
-          </aside>
+          <a
+            class="btn"
+            href="mailto:ttvreskgo@gmail.com
+              ?subject=Edit%20my%20builder%20page
+              &body=Here%E2%80%99s%20what%20I%20want%20to%20change%3A%0A%0A1)%20Name%3A%0A2)%20What%20I%20help%20with%3A%0A3)%20Links%3A"
+          >
+            Edit this page
+          </a>
         </div>
       </section>
 
-      <section id="help" class="section" aria-label="What I help with">
-        <h3>What I help with</h3>
-
-        <div class="grid3">
-          <div class="feature">
-            <div class="badge">Websites & web tools</div>
-            <h4>Simple sites that convert</h4>
-            <p>
-              Landing pages, basic websites, and lightweight web tools that help small businesses look legit and close more deals.
-            </p>
-          </div>
-
-          <div class="feature">
-            <div class="badge">Automation & workflows</div>
-            <h4>Save time, reduce chaos</h4>
-            <p>
-              Streamline tasks using modern tools: forms, templates, tracking, and simple automations that remove busywork.
-            </p>
-          </div>
-
-          <div class="feature">
-            <div class="badge">Tech setup & support</div>
-            <h4>Make it work reliably</h4>
-            <p>
-              Help with devices, logins, basic security, and “why is this not working” troubleshooting — calm, practical, and clear.
-            </p>
-          </div>
-        </div>
-
-        <details class="section">
-          <summary>Optional: add your specialties</summary>
-          <div class="note">
-            Examples you can copy/paste:
-            <ul>
-              <li>“I help realtors and contractors get a clean website + lead capture.”</li>
-              <li>“I set up simple CRM + email workflows for small teams.”</li>
-              <li>“I help local businesses stop fighting their tech.”</li>
-            </ul>
-          </div>
-        </details>
-      </section>
-
-      <section id="community" class="section" aria-label="3DVR community">
-        <h3>Why 3DVR</h3>
-
+      <section>
         <div class="card">
-          <p style="margin:0 0 10px; color:var(--muted)">
-            3DVR.tech is a builder community: people learning, shipping, and helping businesses with modern tools.
-            You don’t have to be “finished” — you just have to be willing to build.
-          </p>
+          <h2 style="margin-top:0">What I can help with</h2>
 
-          <div class="grid3">
+          <div class="grid">
             <div class="feature">
-              <h4>Shared tools</h4>
-              <p>Templates, starter systems, and a simple way to launch projects without reinventing everything.</p>
+              <h3>Websites & online presence</h3>
+              <p>
+                Simple, clean sites and pages that help businesses look
+                legitimate and get contacted.
+              </p>
             </div>
+
             <div class="feature">
-              <h4>Shared clients</h4>
-              <p>Warm intros from the network. Collaboration instead of competition.</p>
+              <h3>Automation & workflows</h3>
+              <p>
+                Reducing repetitive work using modern tools, forms,
+                integrations, and AI-assisted systems.
+              </p>
             </div>
+
             <div class="feature">
-              <h4>Shared learning</h4>
-              <p>Builders help builders. We document what works and keep improving the system.</p>
+              <h3>General tech help</h3>
+              <p>
+                Troubleshooting, setup, and guidance for people who just want
+                their tech to work.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section" aria-label="Contact">
-        <h3>Contact</h3>
-
-        <div class="card">
-          <p class="muted" style="margin-top:0">
-            Want to tailor this page? Send one sentence about what you want to help businesses with.
-          </p>
-
-          <div class="cta-row">
-            <a class="btn primary" href="mailto:ttvreskgo@gmail.com?subject=Quick%20question%20about%20your%203DVR%20builder%20page&body=Hey!%20Reply%20with%201%20sentence%20about%20what%20you%20want%20to%20help%20businesses%20with%20(and%20any%20links%20you%20want%20on%20your%20page).%0A%0A-%20Thomas%20/%203DVR.tech">
-              Email the builder
-            </a>
-            <a class="btn" href="mailto:tmsteph1290@gmail.com?subject=3DVR%20builder%20page%20customization&body=Here%E2%80%99s%20what%20I%20want%20to%20change%20on%20the%20builder%20page%3A%0A%0A1)%20Name%3A%0A2)%20Who%20I%20help%3A%0A3)%20Services%3A%0A4)%20Links%3A%0A5)%20Contact%20preference%3A%0A">
-              Ask Thomas to customize
-            </a>
-          </div>
-
-          <div class="note">
-            <strong>Privacy note:</strong> This page uses only info you already shared (or that your friend provided),
-            and is meant to be edited/approved by you before it’s considered “final.”
-          </div>
+      <section>
+        <div class="note">
+          <strong>Note:</strong> This page is intentionally simple.
+          It’s meant to be edited collaboratively and grow over time.
+          One reply email is enough to personalize it.
         </div>
       </section>
 
-      <section id="customize" class="section" aria-label="Customize">
-        <h3>Customize this page (quick checklist)</h3>
-
-        <div class="card">
-          <ol class="muted" style="margin:0; padding-left:18px">
-            <li><strong>Replace</strong> “Builder Name (editable)” with their name or handle.</li>
-            <li><strong>Change</strong> the avatar initials (“TB”) to match.</li>
-            <li><strong>Edit</strong> the 1–2 sentence intro in the hero section.</li>
-            <li><strong>Pick</strong> 2–3 focus areas in “What I help with”.</li>
-            <li><strong>Add</strong> a link: LinkedIn, GitHub, Instagram, or a portfolio (optional).</li>
-          </ol>
-
-          <div class="cta-row" style="margin-top:14px">
-            <a class="btn primary" href="https://portal.3dvr.tech" target="_blank" rel="noopener">Go to portal</a>
-            <a class="btn" href="https://3dvr.tech" target="_blank" rel="noopener">Main site</a>
-          </div>
-        </div>
-      </section>
-
-      <footer aria-label="Footer">
-        <div>© <span id="year"></span> 3DVR.tech • Builder Profile Starter</div>
-        <div class="smalllinks">
-          <a href="#help">Help</a>
-          <a href="#community">Community</a>
-          <a href="#contact">Contact</a>
-        </div>
+      <footer>
+        <div>© <span id="year"></span></div>
+        <div>Community supported by 3DVR.tech</div>
       </footer>
     </main>
   </div>
 
   <script>
-    // tiny, safe, no-tracking script
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
